@@ -1,0 +1,12 @@
+{
+  "name": "tl-mktplace",
+  "owner": {
+    "name": "Tech Lemonade"
+  },
+  "plugins": [
+    {
+      "name": "uapa-techlemonade",
+      "source": "./uapa"
+    }
+  ]
+}

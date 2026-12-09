@@ -134,10 +134,10 @@ const claudeStatus = "Estrutura conferida e procedimento documentado. Importaç�
 const choices = {
   work: ["ChatGPT Work", "Use a criação de plugin privado quando estiver disponível na sua conta.", "OPENAI", "OpenAI", "", openaiStatus],
   chatgpt: ["ChatGPT Chat", "Use o plugin cadastrado e acessível à conta. Confira a disponibilidade no seletor de plugins.", "OPENAI", "OpenAI", "", openaiStatus],
-  codex: ["Codex CLI", "Extraia o ZIP em uma pasta e execute os comandos abaixo dentro dela.", "CODEX", "Codex", "codex plugin marketplace add .\ncodex plugin add uapa-techlemonade@uapa-local", "Instalação testada em um perfil isolado. A primeira execução com modelo aguarda validação."],
+  codex: ["Codex CLI", "Com acesso Git ao repositório privado, execute os comandos abaixo. O ZIP é a alternativa offline.", "CODEX", "Codex", "codex plugin marketplace add temperini/tl-mktplace\ncodex plugin add uapa-techlemonade@tl-mktplace", "Instalação testada em um perfil isolado. A primeira execução com modelo aguarda validação."],
   claude: ["Claude Chat", "Na área de Plugins, escolha Add e Upload plugin. Verifique se Skills e execução de código estão disponíveis para sua conta.", "CLAUDE", "Claude", "", claudeStatus],
   cowork: ["Claude Cowork", "Importe o ZIP em Plugins e abra uma sessão do Cowork. Verifique a política de plugins e permissões da conta.", "CLAUDE", "Claude", "", claudeStatus],
-  "claude-code": ["Claude Code", "Extraia o ZIP, acesse a pasta do plugin e inicie o Claude Code com o plugin local.", "CLAUDE", "Claude", "claude --plugin-dir .", "Estrutura conferida e procedimento documentado. CLI Claude indisponível no ambiente de build."]
+  "claude-code": ["Claude Code", "Com acesso Git ao repositório privado, execute estes comandos no Claude Code. O ZIP é a alternativa offline.", "CLAUDE", "Claude", "/plugin marketplace add temperini/tl-mktplace\n/plugin install uapa-techlemonade@tl-mktplace", "Estrutura conferida e procedimento documentado. CLI Claude indisponível no ambiente de build."]
 };
 const buttons = [...document.querySelectorAll("[data-platform]")];
 for (const button of buttons) {

@@ -20,6 +20,24 @@ Fábrica de plugins para transformar ideias, conversas e processos profissionais
 - [Pesquisa e evidências](research/FONTES.md)
 - [Especificação original](docs/especificacao-3.0.0.md)
 
+## Instalação pelo GitHub
+
+No Codex CLI, execute:
+
+```sh
+codex plugin marketplace add temperini/tl-mktplace
+codex plugin add uapa-techlemonade@tl-mktplace
+```
+
+No Claude Code, execute na sessão:
+
+```text
+/plugin marketplace add temperini/tl-mktplace
+/plugin install uapa-techlemonade@tl-mktplace
+```
+
+O repositório é privado. A instalação pelo GitHub usa as credenciais Git de uma conta com acesso ao TL Marketplace. Após instalar, abra uma sessão nova e solicite: “UAPA, ajude-me a transformar uma rotina em um plugin.” Veja o [guia por plataforma](COMECE-AQUI.md).
+
 ## Pacotes de instalação
 
 - [ChatGPT Work e ChatGPT Chat](downloads/UAPA-TechLemonade-v0.9.0-OPENAI.zip)

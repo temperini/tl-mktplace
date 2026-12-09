@@ -4,15 +4,30 @@
 | --- | --- | --- |
 | ChatGPT Work ou ChatGPT Chat | ZIP OPENAI. Use o mecanismo privado de criação de plugin, caso sua conta o disponibilize. Após a homologação, o UAPA pode ser cadastrado via Plugin Creator disponível neste ambiente. | ZIP validado localmente. Cadastro e execução na conta pendentes. |
 | Claude Chat ou Cowork | ZIP CLAUDE. Na área de Plugins, use Add → Upload plugin se a opção aparecer para sua conta. Confira a política de Skills e execução de código. | Formato e procedimento documentados. Upload, descoberta e execução na conta pendentes. |
-| Claude Code | Extraia o ZIP CLAUDE. No diretório extraído execute `claude --plugin-dir .`. Em uma sessão nova, procure a skill `/uapa-techlemonade:uapa`. | Fluxo documentado. CLI Claude não disponível para teste local. |
-| Codex CLI | Extraia o ZIP CODEX em pasta limpa. Nessa pasta execute os comandos abaixo. | Instalação local em perfil isolado testada. |
+| Claude Code | Instale pelo catálogo GitHub abaixo. Use o ZIP CLAUDE com `claude --plugin-dir .` como alternativa. | Manifesto e caminhos conferidos. Instalação no Claude Code pendente. |
+| Codex CLI | Instale pelo catálogo GitHub abaixo. O ZIP CODEX é a alternativa offline. | Instalação local e descoberta da skill testadas em checkout de teste. |
 | Host compatível com Agent Plugins 1.0 | ZIP PORTABLE, sem metadados de apresentação OpenAI. Confira suporte nativo antes de importar. | Manifesto correspondente ao padrão, ZIP validado localmente. |
 | Equipe técnica | ZIP SOURCE para editar, testar e reconstruir. | Integridade e reconstrução verificadas. |
 
+## Instalação pelo TL Marketplace
+
+Use uma conta GitHub com acesso ao repositório privado `temperini/tl-mktplace` e autenticação Git configurada no dispositivo.
+
+**Codex CLI**
+
 ```sh
-codex plugin marketplace add .
-codex plugin add uapa-techlemonade@uapa-local
+codex plugin marketplace add temperini/tl-mktplace
+codex plugin add uapa-techlemonade@tl-mktplace
 ```
+
+**Claude Code**
+
+```text
+/plugin marketplace add temperini/tl-mktplace
+/plugin install uapa-techlemonade@tl-mktplace
+```
+
+Confirme a instalação no painel se o Claude Code solicitar. Para usar o marketplace do ZIP CODEX sem GitHub, extraia o pacote e rode nessa pasta `codex plugin marketplace add .` seguido de `codex plugin add uapa-techlemonade@uapa-local`.
 
 **Primeiro uso**
 

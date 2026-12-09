@@ -81,8 +81,8 @@
     "limitations": "Python 3.10+ para a CLI.",
     "platform": "multi",
     "purpose": "Reconstrução, documentação e evidências",
-    "sha256": "a2ad855472fc0c9ef1448a7afe8b61db7e7a2421e1e7d4a4cdd0e4c7274f96bd",
-    "size_bytes": 597370,
+    "sha256": "bd102051c16c62e683ef4c84b04ee2ca74b59faa77daf5f1cb50f7b03f33752a",
+    "size_bytes": 598162,
     "status": "INTEGRIDADE_ZIP_VALIDADA",
     "type": "source",
     "version": "0.9.0"

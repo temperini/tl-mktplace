@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Tech Lemonade"
+  },
+  "description": "Crie e evolua plugins para rotinas profissionais com pesquisa, aprovações por versão e empacotamento.",
+  "homepage": "https://www.techlemonade.org",
+  "interface": {
+    "brandColor": "#00572D",
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/logo-light.png",
+    "defaultPrompt": "UAPA | Tech Lemonade, mostre como começar.",
+    "developerName": "Tech Lemonade",
+    "displayName": "UAPA | Tech Lemonade",
+    "logo": "./assets/logo-light.png",
+    "longDescription": "Crie e evolua plugins para rotinas profissionais com pesquisa, aprovações por versão e empacotamento.",
+    "shortDescription": "Fábrica de plugins"
+  },
+  "name": "uapa-techlemonade",
+  "skills": "./skills/",
+  "version": "0.9.0"
+}
