@@ -1,0 +1,54 @@
+{
+  "routine_id": "editor",
+  "version": "1.0.0",
+  "objective": "Revisar textos",
+  "invariants": [
+    "Preserve intenção"
+  ],
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": "parecer",
+      "action_id": "revisar",
+      "name": "Gerar parecer",
+      "objective": "Revisão editorial",
+      "preconditions": [],
+      "required_inputs": [
+        "Texto"
+      ],
+      "optional_inputs": [],
+      "dependencies": [],
+      "procedure": [
+        "Identificar inconsistências",
+        "Entregar parecer"
+      ],
+      "allowed_tools": [],
+      "decision_rules": [],
+      "expected_result": "Parecer com ajustes",
+      "output_schema": null,
+      "acceptance_criteria": [
+        "Parecer cita trechos"
+      ],
+      "postconditions": [],
+      "exceptions": [],
+      "fallback": "Pedir texto válido",
+      "retry_limit": 1,
+      "stop_conditions": [
+        "Texto ausente"
+      ],
+      "approvals": [],
+      "evidence": [],
+      "autonomy": "ASSISTIDA"
+    }
+  ],
+  "dependencies": [],
+  "decision_rules": [],
+  "approval_points": [],
+  "acceptance_criteria": [
+    "Parecer acompanha revisão"
+  ],
+  "failure_handling": "Solicitar texto legível",
+  "permissions": [],
+  "approved_at": null,
+  "approval_reference": null
+}

@@ -1,0 +1,11 @@
+{
+  "product":"UAPA | Tech Lemonade",
+  "specification":"3.0.0",
+  "version":"0.9.0",
+  "current_state":"S19",
+  "status":"CANDIDATA_A_HOMOLOGACAO",
+  "review":"PENDENTE",
+  "operations_pending_authorization":["Cadastro privado na conta OpenAI","Instalação nas contas Claude","Publicação","Compartilhamento"],
+  "first_use":"Usar em sessão nova com fixture editorial e verificar descoberta, uma recusa de ação e o primeiro gate",
+  "resume":["Consultar o relatório da candidata e os SHA-256","Registrar a homologação","Executar as ações autorizadas","Testar ativação e primeiro uso","Registrar resultados por plataforma"]
+}

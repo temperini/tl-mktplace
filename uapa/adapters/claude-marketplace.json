@@ -1,0 +1,5 @@
+{
+  "name": "techlemonade-local",
+  "owner": {"name": "Tech Lemonade"},
+  "plugins": [{"name": "uapa-techlemonade", "source": "./plugins/uapa-techlemonade"}]
+}

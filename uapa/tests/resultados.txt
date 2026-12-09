@@ -1,0 +1,28 @@
+test_duplicate_json_is_invalid (test_uapa.PackageTests.test_duplicate_json_is_invalid) ... ok
+test_manifest_missing_skill (test_uapa.PackageTests.test_manifest_missing_skill) ... ok
+test_reject_case_conflict (test_uapa.PackageTests.test_reject_case_conflict) ... ok
+test_reject_invalid_zip_and_missing_manifest (test_uapa.PackageTests.test_reject_invalid_zip_and_missing_manifest) ... ok
+test_schema_metaschema (test_uapa.PackageTests.test_schema_metaschema) ... ok
+test_symlinks_are_rejected (test_uapa.PackageTests.test_symlinks_are_rejected) ... ok
+test_zip_traversal (test_uapa.PackageTests.test_zip_traversal) ... ok
+test_checkpoint_and_catalog_roundtrip (test_uapa.WorkflowTests.test_checkpoint_and_catalog_roundtrip) ... ok
+test_cli_error_and_no_partial_distribution (test_uapa.WorkflowTests.test_cli_error_and_no_partial_distribution) ... ok
+test_dependency_and_permission_scope (test_uapa.WorkflowTests.test_dependency_and_permission_scope) ... ok
+test_end_to_end_four_platforms (test_uapa.WorkflowTests.test_end_to_end_four_platforms) ... ok
+test_forward_dependency (test_uapa.WorkflowTests.test_forward_dependency) ... ok
+test_known_secret_pattern_without_printing_value (test_uapa.WorkflowTests.test_known_secret_pattern_without_printing_value) ... ok
+test_live_research_record_and_offline_fallback (test_uapa.WorkflowTests.test_live_research_record_and_offline_fallback) ... ok
+test_modified_proposal_invalidates_downstream (test_uapa.WorkflowTests.test_modified_proposal_invalidates_downstream) ... ok
+test_new_architecture_requires_new_candidate (test_uapa.WorkflowTests.test_new_architecture_requires_new_candidate) ... ok
+test_no_build_without_gates (test_uapa.WorkflowTests.test_no_build_without_gates) ... ok
+test_order_and_explicit_approval (test_uapa.WorkflowTests.test_order_and_explicit_approval) ... ok
+test_preserves_previous_candidate_and_regresses (test_uapa.WorkflowTests.test_preserves_previous_candidate_and_regresses) ... ok
+test_rejected_action_not_in_routine (test_uapa.WorkflowTests.test_rejected_action_not_in_routine) ... ok
+test_stale_candidate_cannot_be_approved (test_uapa.WorkflowTests.test_stale_candidate_cannot_be_approved) ... ok
+test_tool_not_in_routine_permissions (test_uapa.WorkflowTests.test_tool_not_in_routine_permissions) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.313s
+
+OK
+6 seleções de plataforma, mapeamento de links, comandos e atributos de acessibilidade verificados em Node.

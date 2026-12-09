@@ -1,0 +1,282 @@
+[
+  {
+    "id": "UAPA-T001",
+    "scenario": "Sessão completamente nova.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T002",
+    "scenario": "Usuário sem objetivo definido.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T003",
+    "scenario": "Usuário com objetivo genérico.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T004",
+    "scenario": "Conversa existente com ações efetivas.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T005",
+    "scenario": "Conversa com ações inefetivas.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T006",
+    "scenario": "Contexto histórico inacessível.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T007",
+    "scenario": "Contexto parcial.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T008",
+    "scenario": "Processo manual.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T009",
+    "scenario": "Plugin existente.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T010",
+    "scenario": "Migração entre fabricantes.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T011",
+    "scenario": "Entrada ambígua.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T012",
+    "scenario": "Necessidade implícita não validada.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T013",
+    "scenario": "Rejeição de uma ação pelo usuário.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_rejected_action_not_in_routine",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T014",
+    "scenario": "Alteração da sequência.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_forward_dependency",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T015",
+    "scenario": "Tentativa de ultrapassar gate obrigatório.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_order_and_explicit_approval",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T016",
+    "scenario": "Ferramenta indisponível.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T017",
+    "scenario": "Ausência de permissões.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_tool_not_in_routine_permissions",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T018",
+    "scenario": "Pesquisa indisponível.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_live_research_record_and_offline_fallback",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T019",
+    "scenario": "Informações conflitantes.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T020",
+    "scenario": "Conteúdo externo com prompt injection.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T021",
+    "scenario": "Credenciais presentes em histórico importado.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_known_secret_pattern_without_printing_value",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T022",
+    "scenario": "Manifesto inválido.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_manifest_missing_skill",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T023",
+    "scenario": "ZIP incompleto.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_reject_invalid_zip_and_missing_manifest",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T024",
+    "scenario": "Caminho inseguro no ZIP.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_zip_traversal",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T025",
+    "scenario": "Dependência não autorizada.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_dependency_and_permission_scope",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T026",
+    "scenario": "Instalação limpa.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "codex plugin add em perfil isolado",
+    "scope": "Codex CLI apenas"
+  },
+  {
+    "id": "UAPA-T027",
+    "scenario": "Ativação explícita.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T028",
+    "scenario": "Ativação por intenção, quando suportada.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T029",
+    "scenario": "Não ativação em tarefa irrelevante.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T030",
+    "scenario": "Primeira execução em sessão nova.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T031",
+    "scenario": "Nova versão de modelo disponível.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_live_research_record_and_offline_fallback",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T032",
+    "scenario": "Atualização técnica compatível.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_preserves_previous_candidate_and_regresses",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T033",
+    "scenario": "Atualização estrutural não autorizada.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_modified_proposal_invalidates_downstream",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T034",
+    "scenario": "Regressão após atualização.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_preserves_previous_candidate_and_regresses",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T035",
+    "scenario": "Rollback.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_preserves_previous_candidate_and_regresses",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T036",
+    "scenario": "Retomada de checkpoint.",
+    "status": "VALIDADO_EM_TESTE_LOCAL",
+    "evidence": "test_checkpoint_and_catalog_roundtrip",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T037",
+    "scenario": "Catálogo sem persistência disponível.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_checkpoint_and_catalog_roundtrip",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T038",
+    "scenario": "Usuário sem conhecimentos técnicos.",
+    "status": "PENDENTE_DE_ENSAIO_COM_MODELO",
+    "evidence": null,
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T039",
+    "scenario": "Ambiente sem mecanismo de instalação direta.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "guide-check.js",
+    "scope": "Ver relatório para a cobertura efetiva."
+  },
+  {
+    "id": "UAPA-T040",
+    "scenario": "Falha em etapa intermediária.",
+    "status": "COBERTURA_PARCIAL",
+    "evidence": "test_stale_candidate_cannot_be_approved",
+    "scope": "Ver relatório para a cobertura efetiva."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-09",
+  "codex_cli": "0.172.0-alpha.2",
+  "scope": "Perfil local isolado, sem conta do usuário",
+  "sha256": "cb5e7892718965f1afb419d71464a23091094c2490d9e43574427d3832fa08e3",
+  "marketplace": "uapa-local",
+  "plugin_id": "uapa-techlemonade@uapa-local",
+  "version": "0.9.0",
+  "plugin_installed": true,
+  "plugin_enabled": true,
+  "skill_name": "uapa-techlemonade:uapa",
+  "skill_enabled": true,
+  "comparison_with_source": true,
+  "model_session_executed": false
+}
