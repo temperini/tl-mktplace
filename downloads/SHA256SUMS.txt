@@ -1,0 +1,3 @@
+ce7df30df42047762b2f61457962e8ce67645c0135b80249350975c5fe2ebd88  mestre-gerador-de-prompts-0.3.0-alpha.1-claude.zip
+0110b0573acc8d666d8d7bf3425149289b2627fabc1d8b90d091b7c72cf827a9  mestre-gerador-de-prompts-0.3.0-alpha.1.zip
+9c191377acff0327aa16e8002eb0680b3b1ab1f18488ef36bf3c178e2aa9e3cd  mestre-gerador-de-prompts-kit.zip
