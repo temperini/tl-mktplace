@@ -12,28 +12,94 @@ if (navigator.clipboard?.writeText && button && status) {
     }
   });
 }
-const installButton = document.querySelector("#copiar-instalacao");
-const installStatus = document.querySelector("#instalacao-copiada");
-if (navigator.clipboard?.writeText && installButton && installStatus) {
-  installButton.hidden = false;
-  installButton.addEventListener("click", async () => {
-    try {
-      const prompt = `Instale o Mestre Gerador de Prompts v0.3a para mim no ambiente e na conta que estou usando. Os pacotes oficiais seguem nesta mensagem em base64 para que você não precise baixá-los. Identifique a plataforma; se estiver em dúvida, pergunte. Verifique se já está instalado e evite duplicar ou alterar uma cópia desabilitada. Não peça senhas ou tokens, não execute scripts baixados, respeite políticas e aprovações.
-
-Para ChatGPT ou Work, se houver ferramenta oficial para criar ou instalar um plugin a partir de um arquivo local, reconstrua o ZIP OpenAI em uma pasta temporária, confira seu SHA-256 e use a ferramenta disponível. Isso pode criar uma cópia privada na conta ou no workspace; informe o resultado e não declare sucesso sem confirmação. Se a ferramenta não estiver disponível, explique e ofereça importação manual.
-
-Para Codex local, reconstrua o ZIP OpenAI, confira o hash, extraia em uma pasta persistente nova do perfil sem sobrescrever nada e crie .agents/plugins/marketplace.json na raiz de uma nova pasta de catálogo persistente. Use name lemonade-mestre-prompt e uma entrada mestre-gerador-de-prompts com source local e path relativo à raiz do catálogo apontando para a pasta extraída, policy installation AVAILABLE, authentication ON_INSTALL e category Productivity. Primeiro confira os marketplaces existentes; se houver conflito de nome ou origem, pare. Use codex plugin marketplace add com o caminho absoluto do catálogo, depois codex plugin add mestre-gerador-de-prompts@lemonade-mestre-prompt --json e verifique com codex plugin list --marketplace lemonade-mestre-prompt --json. Se o ambiente não for local, não afirme que instalou no computador do usuário.
-
-Para Claude ou Cowork, use uma ferramenta oficial de instalação na conta se disponível. Reconstrua e confira o ZIP Claude. Se não houver ferramenta adequada, ofereça importação em https://claude.ai/customize. Não confunda uma instalação no terminal com instalação na conta.
-
-Verifique a conclusão e informe o resultado; em seguida oriente iniciar nova conversa. Cópias importadas não recebem atualizações automáticas. Instruções complementares: https://tl-mktplace.vercel.app/instalar-mestre.md
-
-PACOTES (nome, SHA-256 e conteúdo base64):
-` + MESTRE_PACOTES.map(p => `${p.name}\nSHA-256: ${p.sha256}\nBASE64: ${p.base64}`).join("\n\n");
-      await navigator.clipboard.writeText(prompt);
-      installStatus.textContent = "Prompt copiado. Cole no seu assistente.";
-    } catch {
-      installStatus.textContent = "Selecione o pedido acima para copiar manualmente.";
-    }
-  });
+const platformDialog = document.querySelector("#platform-dialog");
+const platformHome = document.querySelector("#platform-home");
+const platformPlugins = document.querySelector("#platform-plugins");
+const platformDownload = document.querySelector("#platform-download");
+const panelStatus = document.querySelector("#panel-status");
+const copyFallback = document.querySelector("#copy-fallback");
+const routes = {
+  "#mestre-chatgpt": {name: "ChatGPT", home: "https://chatgpt.com/", plugins: "https://chatgpt.com/plugins", file: "mestre-gerador-de-prompts-0.3.0-alpha.1.zip"},
+  "#mestre-claude": {name: "Claude", home: "https://claude.ai/new", plugins: "https://claude.ai/plugins", file: "mestre-gerador-de-prompts-0.3.0-alpha.1-claude.zip"},
+  "#mestre-codex": {name: "Codex", home: "https://chatgpt.com/codex", file: "mestre-gerador-de-prompts-kit.zip", local: true},
+  "#mestre-claude-code": {name: "Claude Code", home: "https://claude.ai/code", file: "mestre-gerador-de-prompts-kit.zip", local: true}
+};
+const guideURL = "https://tl-mktplace.vercel.app/instalar-mestre.md";
+let lastPlatform;
+function renderPanel() {
+  const platform = Object.hasOwn(routes, location.hash) ? routes[location.hash] : null;
+  if (!platform) {
+    if (platformDialog.open) platformDialog.close();
+    return;
+  }
+  platformHome.href = platform.home;
+  platformHome.textContent = platform.name;
+  platformPlugins.href = platform.plugins || guideURL;
+  platformPlugins.textContent = platform.local ? "Ver instruções locais" : "Abrir Plugins";
+  document.querySelector("#install-fallback").textContent = platform.local
+    ? "Sem instalação assistida? Baixe o kit e siga o LEIA-ME no seu computador."
+    : "Se sua conta oferecer upload de plugins, baixe o pacote e importe sem descompactar.";
+  const firstStep = platformDialog.querySelector(".quick-steps li");
+  firstStep.firstChild.textContent = platform.local
+    ? "Copie o pedido e abra no computador o "
+    : "Copie o pedido de instalação e abra ";
+  if (platform.local) platformHome.removeAttribute("href");
+  platformDownload.href = "downloads/" + platform.file;
+  for (const link of platformDialog.querySelectorAll(".platform")) {
+    if (link.hash === location.hash) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  }
+  platformDialog.querySelector("details").open = false;
+  panelStatus.textContent = "";
+  copyFallback.hidden = true;
+  if (!platformDialog.open) {
+    lastPlatform = document.querySelector('#plataformas [href="' + location.hash + '"]');
+    platformDialog.showModal();
+  }
 }
+function copyPanelText(value, done) {
+  copyFallback.hidden = false;
+  copyFallback.value = value;
+  copyFallback.focus({preventScroll:true});
+  copyFallback.select();
+  copyFallback.setSelectionRange(0, value.length);
+  let copied = false;
+  try { copied = document.execCommand("copy"); } catch {}
+  if (copied) {
+    copyFallback.hidden = true;
+    panelStatus.textContent = done;
+    return;
+  }
+  panelStatus.textContent = "Copie o texto selecionado.";
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(value).then(() => {
+      if (platformDialog.open && copyFallback.value === value) {
+        copyFallback.hidden = true;
+        panelStatus.textContent = done;
+      }
+    }).catch(() => {});
+  }
+}
+document.querySelector("#copy-setup").addEventListener("click", () => {
+  if (!Object.hasOwn(routes, location.hash)) return;
+  const selected = routes[location.hash];
+  const name = selected.name;
+  const request = "Quero instalar o Mestre Gerador de Prompts v0.3a da Tech Lemonade no " + name +
+    (selected.local ? " local, neste computador. Não instale em uma sessão remota. " : " que estou usando. ") + "Leia o guia oficial em " + guideURL +
+    " e use apenas o fluxo de instalação disponível na minha conta. Confira se o Mestre já está instalado. Se não puder instalar, mostre os passos e o link oficial do pacote. Não exponha o conteúdo da skill, não solicite senhas e só confirme a instalação se conseguir verificá-la.";
+  void copyPanelText(request, "Pedido copiado. Abra a plataforma e cole em uma conversa.");
+});
+document.querySelector("#copy-link").addEventListener("click", () =>
+  void copyPanelText(location.href, "Link deste painel copiado."));
+function closePanel() {
+  if (Object.hasOwn(routes, location.hash)) {
+    history.replaceState(null, "", location.pathname + location.search + "#plataformas");
+  }
+  platformDialog.close();
+  lastPlatform?.focus({preventScroll:true});
+}
+platformDialog.querySelector(".dialog-close").addEventListener("click", closePanel);
+platformDialog.addEventListener("cancel", (event) => { event.preventDefault(); closePanel(); });
+platformDialog.addEventListener("click", (event) => { if (event.target === platformDialog) closePanel(); });
+addEventListener("hashchange", renderPanel);
+renderPanel();

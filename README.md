@@ -12,3 +12,9 @@ Site estático da Tech Lemonade. Primeiro recurso: Mestre Gerador de Prompts v0.
 ## Manter
 
 Use nomes de arquivo com versão, não sobrescreva versões publicadas e atualize o catálogo para apontar aos novos ZIPs. Ao adicionar outro recurso, inclua compatibilidade, passos de instalação, exemplo de uso e documentação. GitHub Releases é uma opção para arquivar distribuições futuras de forma rastreável; o catálogo mantém o link público para instalação. Publicação nos diretórios de OpenAI e Anthropic é um canal separado, sujeito à disponibilidade e revisão de cada plataforma.
+
+### Links diretos
+
+Use `/#mestre-chatgpt`, `/#mestre-claude`, `/#mestre-codex` ou `/#mestre-claude-code` para abrir a plataforma certa; `/#game` abre o destaque do jogo. O botão copia apenas o pedido de instalação e a URL do guia, nunca as instruções do Mestre nem o pacote em Base64. O pacote continua legível para quem tem acesso ao arquivo; não use este formato como proteção de propriedade intelectual. Para um produto cujo método precise ficar privado, use um serviço autenticado que execute o método no servidor.
+
+A imagem do banner é uma captura da versão pública de Lemonade Juice Maker, não uma tela gerada.
