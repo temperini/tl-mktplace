@@ -1,5 +1,7 @@
 # Lemonade Labs | catálogo público
 
+Página oficial: https://techlemonade.org/labs/. O endereço do projeto Vercel permanece ativo para links publicados anteriormente.
+
 Site estático da Tech Lemonade. Recursos: Mestre Gerador de Prompts v0.3a e Lemonade Plugin Lab (alfa 0.1.0-alpha.1, método v3.2). Não há login, formulários, scripts de terceiros, cookies de analytics ou conectores. Os pacotes de instalação contêm instruções legíveis do gerador.
 
 ## Publicar
