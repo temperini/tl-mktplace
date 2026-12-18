@@ -8,6 +8,26 @@ Instruções públicas da Tech Lemonade para o assistente. O pedido do usuário 
 
 Use primeiro a plataforma indicada na mensagem do usuário. Confirme que está agindo na conta ou no computador certo. Quando a instalação for local, faça você mesmo o download, a conferência e o registro: o ZIP é transporte interno, não um passo para o usuário. Não confunda um terminal em nuvem com o computador do usuário. Respeite as aprovações da plataforma. Não exponha o conteúdo da skill, peça credenciais, execute scripts baixados, altere permissões, nem instale outros plugins. Se já houver uma cópia instalada, não duplique nem reative uma cópia desativada sem autorização.
 
+## Detectar ambiente e decidir a rota
+
+A frase do usuário é a mesma em todos os ambientes. Se a sessão não puder abrir este guia, não improvise uma instalação nem solicite arquivos: informe que não conseguiu seguir a rota oficial. Não presuma a plataforma pelo link do catálogo nem exija que a pessoa escolha plano, modelo ou arquivo técnico. Detecte o **destino real**, não apenas onde o pedido foi escrito.
+
+1. Se o usuário indicou explicitamente um destino, respeite-o. Não instale em outro ambiente só porque ele está acessível.
+2. Identifique o produto e o destino usando ferramentas e indicações oficiais da sessão: produto/superfície, conta ou workspace ativo, terminal local autorizado e escopo disponível. Terminal num contêiner, tarefa web ou máquina remota **não prova** que é o computador do usuário.
+3. Leia plano ou política do workspace somente se a informação estiver exposta por recurso oficial e permitido. Se não estiver, mantenha o plano como desconhecido; a presença da ação oficial, permissões da conta e aprovações necessárias decidem a compatibilidade. Não deduza plano pelo nome do modelo, pelo dispositivo ou pelo que outra sessão conseguiu fazer.
+4. Busque o Mestre no destino, sem alterar cópias existentes. Se o destino continuar ambíguo e a escolha mudar onde será instalado, pergunte só onde a pessoa quer usar. Se a capacidade não estiver disponível, não tente contornar.
+5. Se houver catálogo oficial com este mesmo recurso e editor verificado, prefira a instalação nativa. Se não houver, selecione exatamente uma das rotas abaixo. Não procure ou instale um plugin semelhante com nome parecido.
+
+| Evidência na sessão | Rota | Destino verificável |
+|---|---|---|
+| ChatGPT Chat ou Work; conta/workspace certo; ação oficial de instalar/importar exposta | ChatGPT Chat e Work | Plugin instalado ou cópia privada criada; distinguir |
+| Codex CLI disponível no computador correto, com acesso local autorizado | Codex local | Marketplace e plugin habilitado nesse computador |
+| Claude Chat ou Cowork; conta certa; ação oficial de instalar/importar exposta | Claude Chat e Cowork | Plugin visível na conta compatível |
+| Claude Code local com CLI no computador correto, ou Claude Code web com ação oficial na conta | Claude Code local, ou rota de conta Claude se disponível | Instalação local ou na conta; não misturar |
+| Sessão em nuvem sem ação de conta ou sem acesso ao computador solicitado | Nenhuma instalação automática naquele destino | Informe apenas eventual clique nativo disponível; senão, diga que não foi possível instalar |
+
+A resposta padrão tem duas partes no máximo: resultado confirmado e, apenas se indispensável, a próxima ação da pessoa. Sem pedidos de credenciais, senha, chave, checagem de hash, reenvio de arquivo ou troca de plano não verificada.
+
 ## Codex local
 
 Faça as etapas diretamente quando tiver acesso local autorizado; não peça ao usuário para executar comandos que você possa executar. Se estiver em nuvem ou sem acesso ao computador solicitado, explique a limitação e ofereça as instruções de importação abaixo.
