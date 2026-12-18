@@ -56,3 +56,21 @@ function resolveSharedLink() {
 }
 addEventListener("hashchange", resolveSharedLink);
 resolveSharedLink();
+
+const filters = document.querySelector("#lab-filters");
+if (filters) {
+  const controls = [...filters.querySelectorAll("button[data-filter]")];
+  const cards = [...document.querySelectorAll(".discovery-card[data-category]")];
+  const count = document.querySelector("#lab-count");
+  filters.hidden = false;
+  for (const control of controls) control.addEventListener("click", () => {
+    const wanted = control.dataset.filter;
+    let visible = 0;
+    for (const card of cards) {
+      card.hidden = wanted !== "all" && card.dataset.category !== wanted;
+      if (!card.hidden) visible++;
+    }
+    for (const button of controls) button.setAttribute("aria-pressed", String(button === control));
+    if (count) count.textContent = visible === 1 ? "1 recurso disponível" : visible + " recursos disponíveis";
+  });
+}
