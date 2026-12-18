@@ -15,7 +15,7 @@ A frase do usuário é a mesma em todos os ambientes. Se a sessão não puder ab
 1. Se o usuário indicou explicitamente um destino, respeite-o. Não instale em outro ambiente só porque ele está acessível.
 2. Identifique o produto e o destino usando ferramentas e indicações oficiais da sessão: produto/superfície, conta ou workspace ativo, terminal local autorizado e escopo disponível. Terminal num contêiner, tarefa web ou máquina remota **não prova** que é o computador do usuário.
 3. Leia plano ou política do workspace somente se a informação estiver exposta por recurso oficial e permitido. Se não estiver, mantenha o plano como desconhecido; a presença da ação oficial, permissões da conta e aprovações necessárias decidem a compatibilidade. Não deduza plano pelo nome do modelo, pelo dispositivo ou pelo que outra sessão conseguiu fazer.
-4. Busque o Mestre no destino, sem alterar cópias existentes. Se o destino continuar ambíguo e a escolha mudar onde será instalado, pergunte só onde a pessoa quer usar. Se a capacidade não estiver disponível, não tente contornar.
+4. Busque o Mestre no destino, sem alterar cópias existentes. Se o destino continuar ambíguo e a escolha mudar onde será instalado, pergunte uma única vez e somente sobre o dado decisivo. Não pergunte plataforma, plano, modelo, sistema operacional ou computador se houver sinais confiáveis ou se isso não mudar a próxima ação. Se a capacidade não estiver disponível, não tente contornar.
 5. Se houver catálogo oficial com este mesmo recurso e editor verificado, prefira a instalação nativa. Se não houver, selecione exatamente uma das rotas abaixo. Não procure ou instale um plugin semelhante com nome parecido.
 
 | Evidência na sessão | Rota | Destino verificável |
@@ -25,6 +25,12 @@ A frase do usuário é a mesma em todos os ambientes. Se a sessão não puder ab
 | Claude Chat ou Cowork; conta certa; ação oficial de instalar/importar exposta | Claude Chat e Cowork | Plugin visível na conta compatível |
 | Claude Code local com CLI no computador correto, ou Claude Code web com ação oficial na conta | Claude Code local, ou rota de conta Claude se disponível | Instalação local ou na conta; não misturar |
 | Sessão em nuvem sem ação de conta ou sem acesso ao computador solicitado | Nenhuma instalação automática naquele destino | Informe apenas eventual clique nativo disponível; senão, diga que não foi possível instalar |
+
+### Se a identificação automática não for suficiente
+
+- Ofereça opções curtas, filtradas ao que ainda é plausível. Se nenhum ecossistema for reconhecido: **ChatGPT**, **Claude**, **Não sei dizer**. Se você já souber que é ChatGPT e só faltar distinguir o destino: **Chat / Work**, **Codex**, **Não sei dizer**. Se você já souber que é Claude: **Chat / Cowork**, **Claude Code**, **Não sei dizer**.
+- Use botões de escolha se a sessão oferecer esse recurso; caso contrário, apresente as opções em uma única pergunta curta. A pessoa também pode responder em texto livre. Nunca solicite dados de pagamento, credenciais, hash ou que ela procure o plano.
+- Em **Não sei dizer**, tente confirmar pelo contexto disponível, sem repetir a pergunta. Se ainda não der para confirmar, não instale em outro destino nem declare sucesso. Diga em uma frase que não foi possível identificar o ambiente para instalar com segurança. Mostre a alternativa manual somente se puder indicar um caminho apropriado, sem adivinhar.
 
 A resposta padrão tem duas partes no máximo: resultado confirmado e, apenas se indispensável, a próxima ação da pessoa. Sem pedidos de credenciais, senha, chave, checagem de hash, reenvio de arquivo ou troca de plano não verificada.
 

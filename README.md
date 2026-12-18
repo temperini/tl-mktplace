@@ -15,6 +15,6 @@ Use nomes de arquivo com versão, não sobrescreva versões publicadas e atualiz
 
 ### Links diretos
 
-Use `/#mestre-chatgpt` e `/#mestre-claude` para abrir os ecossistemas. Links diretos por ambiente: `/#mestre-chatgpt-chat`, `/#mestre-codex`, `/#mestre-claude-chat` e `/#mestre-claude-code`; `/#game` abre o destaque do jogo. O botão copia apenas o pedido de instalação e a URL do guia, nunca as instruções do Mestre nem o pacote em Base64. O pacote continua legível para quem tem acesso ao arquivo; não use este formato como proteção de propriedade intelectual. Para um produto cujo método precise ficar privado, use um serviço autenticado que execute o método no servidor.
+Use `/#plataformas` para abrir o cartão e copiar o prompt sem escolher plataforma. Use `/#instalar` ou os atalhos `/#pacote-chatgpt`, `/#pacote-claude` e `/#pacote-local` para os pacotes manuais. Os links antigos continuam chegando ao cartão ou pacote correspondente; `/#game` abre o destaque do jogo. O botão copia apenas o pedido e a URL do guia, nunca as instruções do Mestre nem o pacote em Base64. O pacote continua legível para quem tem acesso ao arquivo; não use este formato como proteção de propriedade intelectual. Para um produto cujo método precise ficar privado, use um serviço autenticado que execute o método no servidor.
 
 A imagem do banner é uma captura da versão pública de Lemonade Juice Maker, não uma tela gerada.
