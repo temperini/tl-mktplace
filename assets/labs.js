@@ -74,3 +74,15 @@ if (filters) {
     if (count) count.textContent = visible === 1 ? "1 recurso disponível" : visible + " recursos disponíveis";
   });
 }
+
+// Same direct contact flow and public business destination as techlemonade.org.
+const contactWhatsApp = document.querySelector("#tl-contact-whatsapp");
+if (contactWhatsApp) {
+  contactWhatsApp.hidden = false;
+  contactWhatsApp.addEventListener("click", () => {
+    const number = [32,36,38,32,32,34,38,46,46,34,47,34,34].map(n => String.fromCharCode(n ^ 23)).reverse().join("");
+    const message = "Olá! Vim pelo site da Tech Lemonade e quero conversar sobre IA na minha empresa.";
+    const tab = window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+    if (tab) tab.opener = null;
+  });
+}
