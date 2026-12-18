@@ -1,6 +1,6 @@
 # Lemonade Labs | catálogo público
 
-Site estático da Tech Lemonade. Primeiro recurso: Mestre Gerador de Prompts v0.3a (versão dos pacotes: 0.3.0-alpha.1). Não há login, formulários, scripts de terceiros, cookies de analytics ou conectores. Os pacotes de instalação contêm instruções legíveis do gerador.
+Site estático da Tech Lemonade. Recursos: Mestre Gerador de Prompts v0.3a e Lemonade Plugin Lab (alfa 0.1.0-alpha.1, método v3.2). Não há login, formulários, scripts de terceiros, cookies de analytics ou conectores. Os pacotes de instalação contêm instruções legíveis do gerador.
 
 ## Publicar
 
@@ -18,3 +18,7 @@ Use nomes de arquivo com versão, não sobrescreva versões publicadas e atualiz
 Use `/#plataformas` para abrir o cartão e copiar o prompt sem escolher plataforma. Use `/#instalar` ou os atalhos `/#pacote-chatgpt`, `/#pacote-claude` e `/#pacote-local` para os pacotes manuais. Os links antigos continuam chegando ao cartão ou pacote correspondente; `/#game` abre o destaque do jogo. O botão copia apenas o pedido e a URL do guia, nunca as instruções do Mestre nem o pacote em Base64. O pacote continua legível para quem tem acesso ao arquivo; não use este formato como proteção de propriedade intelectual. Para um produto cujo método precise ficar privado, use um serviço autenticado que execute o método no servidor.
 
 A imagem do banner é uma captura da versão pública de Lemonade Juice Maker, não uma tela gerada.
+
+### Lemonade Plugin Lab
+
+Cartão público: `/#lemonade-plugin-lab`. A frase única usa `/instalar-plugin-lab.md`. Há um pacote para OpenAI, um para Claude e um kit local, com verificação técnica interna no manifesto de downloads. O conteúdo v3.2 é uma referência dentro da skill, não conteúdo da página.

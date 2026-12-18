@@ -86,3 +86,36 @@ if (contactWhatsApp) {
     if (tab) tab.opener = null;
   });
 }
+
+const labCopy = document.querySelector("[data-lab-copy]");
+const labPrompt = document.querySelector(".lab-install-prompt");
+const labStatus = document.querySelector(".lab-install-status");
+if (labCopy && labPrompt && labStatus) {
+  labPrompt.hidden = true;
+  labCopy.hidden = false;
+  labCopy.addEventListener("click", async () => {
+    const prompt = labPrompt.value.trim();
+    try {
+      await navigator.clipboard.writeText(prompt);
+      labPrompt.hidden = true;
+      labStatus.textContent = "Copiado. Cole na sessão em que quer usar o Lemonade Plugin Lab.";
+    } catch {
+      labPrompt.hidden = false;
+      labPrompt.focus();
+      labPrompt.select();
+      try {
+        if (document.execCommand("copy")) {
+          labPrompt.hidden = true;
+          labCopy.focus();
+          labStatus.textContent = "Copiado.";
+          return;
+        }
+      } catch {}
+      labStatus.textContent = "Copie o texto selecionado.";
+    }
+  });
+}
+const labManual = document.getElementById("instalar-plugin-lab");
+function openLabManual() { if (labManual && location.hash === "#instalar-plugin-lab") labManual.open = true; }
+addEventListener("hashchange", openLabManual);
+openLabManual();

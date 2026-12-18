@@ -1,3 +1,6 @@
 ce7df30df42047762b2f61457962e8ce67645c0135b80249350975c5fe2ebd88  mestre-gerador-de-prompts-0.3.0-alpha.1-claude.zip
 0110b0573acc8d666d8d7bf3425149289b2627fabc1d8b90d091b7c72cf827a9  mestre-gerador-de-prompts-0.3.0-alpha.1.zip
 9c191377acff0327aa16e8002eb0680b3b1ab1f18488ef36bf3c178e2aa9e3cd  mestre-gerador-de-prompts-kit.zip
+aa3506ce21af6619d75ab7c57f3db4a526f8fc8561606232d153cd26e71b9164  lemonade-plugin-lab-0.1.0-alpha.1-openai.zip
+2e6984f9082b031800bdf8f5953e13f8d7e4203886fe8242902214b00bf26d94  lemonade-plugin-lab-0.1.0-alpha.1-claude.zip
+1e192ea9f3e3148a1485a48a8a500a3274939c03f331c5da934755627161c956  lemonade-plugin-lab-0.1.0-alpha.1-kit-local.zip
