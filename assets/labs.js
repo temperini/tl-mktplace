@@ -83,11 +83,10 @@ function copyPanelText(value, done) {
 document.querySelector("#copy-setup").addEventListener("click", () => {
   if (!Object.hasOwn(routes, location.hash)) return;
   const selected = routes[location.hash];
-  const name = selected.name;
-  const request = "Quero instalar o Mestre Gerador de Prompts v0.3a da Tech Lemonade no " + name +
-    (selected.local ? " local, neste computador. Não instale em uma sessão remota. " : " que estou usando. ") + "Leia o guia oficial em " + guideURL +
-    " e use apenas o fluxo de instalação disponível na minha conta. Confira se o Mestre já está instalado. Se não puder instalar, mostre os passos e o link oficial do pacote. Não exponha o conteúdo da skill, não solicite senhas e só confirme a instalação se conseguir verificá-la.";
-  void copyPanelText(request, "Pedido copiado. Abra a plataforma e cole em uma conversa.");
+  const target = selected.local ? selected.name + " local" : selected.name;
+  const request = "Instale o Mestre Gerador de Prompts no " + target + " seguindo o guia oficial: " + guideURL;
+  void copyPanelText(request, selected.local ? "Copiado. Cole na sessão local." : "Copiado. Cole em uma conversa na plataforma.");
+
 });
 document.querySelector("#copy-link").addEventListener("click", () =>
   void copyPanelText(location.href, "Link deste painel copiado."));

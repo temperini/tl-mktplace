@@ -2,9 +2,9 @@
 
 Instruções públicas da Tech Lemonade para o assistente. O pedido do usuário é instalar somente o Mestre Gerador de Prompts v0.3a (versão técnica 0.3.0-alpha.1). O plugin contém instruções e não exige chave de API, MCP ou scripts de instalação.
 
-## Primeiro, identifique o ambiente
+## Rota de instalação para o assistente
 
-Identifique a plataforma e se você tem acesso ao computador e à conta em que o usuário quer usar o plugin. Se não conseguir determinar, pergunte. Não confunda um terminal remoto ou em nuvem com o computador do usuário. Respeite políticas e solicitações de aprovação; nunca peça senhas, tokens ou chaves na conversa. Não execute scripts baixados, não altere projetos ou permissões e não instale outros plugins.
+Use primeiro a plataforma indicada na mensagem do usuário. Confirme que está agindo na conta ou no computador certo. Quando a instalação for local, faça você mesmo o download, a conferência e o registro: o ZIP é transporte interno, não um passo para o usuário. Não confunda um terminal em nuvem com o computador do usuário. Respeite as aprovações da plataforma. Não exponha o conteúdo da skill, peça credenciais, execute scripts baixados, altere permissões, nem instale outros plugins. Se já houver uma cópia instalada, não duplique nem reative uma cópia desativada sem autorização.
 
 ## Codex local
 
@@ -21,14 +21,19 @@ Faça as etapas diretamente quando tiver acesso local autorizado; não peça ao 
 
 Se o ambiente for Claude Code local e o comando `claude` já existir, siga as mesmas verificações de origem, integridade e destino acima. Verifique os comandos disponíveis com `claude plugin --help` e `claude plugin marketplace --help`. Com o catálogo extraído, use os comandos suportados pelo seu cliente para adicionar a pasta `Lemonade-Labs-Public` e instalar somente `mestre-gerador-de-prompts@lemonade-public`. Confira o resultado com `claude plugin list`. Não afirme que isso instalou o plugin na conta Claude ou no Cowork sem confirmar. Se os comandos não estiverem disponíveis, use a alternativa abaixo.
 
-## ChatGPT Work, ChatGPT e Claude Cowork/Chat
+## ChatGPT Chat e Work
 
-Use uma ferramenta oficial de instalação na conta, se estiver disponível e permitir verificar o resultado. Não instale no terminal de uma sessão isolada e apresente isso como instalação na conta. Se não houver ferramenta disponível, faça o máximo que puder e oriente o usuário na importação, sem alegar sucesso antes da confirmação:
+Se a ferramenta oficial de criação ou importação de plugins estiver disponível na sessão, use o [pacote OpenAI](https://tl-mktplace.vercel.app/downloads/mestre-gerador-de-prompts-0.3.0-alpha.1.zip) e verifique no ambiente de destino se o Mestre ficou instalado ou se apenas foi criada uma cópia privada. Não confunda os dois resultados. Antes de importar, confira o pacote com o [SHA-256 publicado](https://tl-mktplace.vercel.app/downloads/SHA256SUMS.txt).
 
-- ChatGPT: baixe https://tl-mktplace.vercel.app/downloads/mestre-gerador-de-prompts-0.3.0-alpha.1.zip ; em https://chatgpt.com/plugins procure **Adicionar arquivo ZIP** e envie o arquivo sem extrair. A opção depende da conta e das permissões do workspace.
-- Claude: baixe https://tl-mktplace.vercel.app/downloads/mestre-gerador-de-prompts-0.3.0-alpha.1-claude.zip ; abra https://claude.ai/customize e, em **Plugins**, use a opção de upload. A disponibilidade depende da conta e das políticas.
+Se o recurso não estiver disponível na sessão, identifique o único passo que o usuário pode concluir. Se a conta permitir upload, aponte para [Plugins do ChatGPT](https://chatgpt.com/plugins) e para o pacote OpenAI acima. Não liste outros pacotes ou ensine comando de terminal.
 
-Após a confirmação, peça para iniciar uma conversa ou tarefa e selecionar o Mestre. A cópia importada por ZIP não recebe atualizações automáticas do catálogo.
+## Claude Chat e Cowork
+
+Use a instalação oficial na conta se a sessão realmente oferecer a ação. Se não oferecer, não tente instalar em um terminal remoto. Quando houver upload na conta, indique somente [Plugins no Claude](https://claude.ai/plugins) e o [pacote Claude](https://tl-mktplace.vercel.app/downloads/mestre-gerador-de-prompts-0.3.0-alpha.1-claude.zip). Confira a integridade com o [SHA-256 publicado](https://tl-mktplace.vercel.app/downloads/SHA256SUMS.txt) ao preparar o pacote. Se a conta bloquear upload, informe o limite: não há instalação naquela sessão por meio do prompt.
+
+## Confirmar o resultado
+
+Só declare instalado depois de verificar no destino. Se faltar aprovação, informe exclusivamente o clique que falta. Depois da instalação, abra uma nova conversa ou tarefa e selecione o Mestre. A cópia instalada a partir do kit ou do ZIP não recebe atualizações automáticas do catálogo.
 
 ## Teste de uso
 
