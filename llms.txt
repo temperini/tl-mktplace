@@ -1,0 +1,24 @@
+# Lemonade Labs
+
+> O catálogo público da Tech Lemonade. Conheça os recursos da Tech Lemonade: Lemonade Plugin Lab, Mestre Gerador de Prompts e Lemonade Juice Maker.
+
+- Página: https://techlemonade.org/labs/
+- Site da Tech Lemonade: https://techlemonade.org/
+- Idioma: português do Brasil
+
+## Ferramentas
+
+- [Lemonade Plugin Lab](https://techlemonade.org/labs/#lemonade-plugin-lab) (alfa, v0.1.0-alpha.1, ChatGPT e Claude): Descubra onde você mais repete trabalho com IA e transforme seus melhores usos em rotinas prontas pra repetir ou automatizar. Guia de instalação: https://techlemonade.org/labs/instalar-plugin-lab.md
+- [Mestre Gerador de Prompts](https://techlemonade.org/labs/#ferramenta) (v0.3a, ChatGPT e Claude): Transforme um pedido vago em instruções que a IA entenda. Guia de instalação: https://techlemonade.org/labs/instalar-mestre.md
+
+## Jogo
+
+- [Lemonade Juice Maker](https://techlemonade.org/game/) (beta): De uma barraca a uma operação com equipe e agentes. As decisões são suas.
+
+## Perguntas rápidas
+
+- Os recursos do Lemonade Labs são gratuitos? Sim. A Tech Lemonade não cobra para usar o que publica no Labs. Os recursos são experimentais e podem apresentar erros ou receber atualizações frequentes. Se a ferramenta rodar em outra plataforma, ela pode ter requisitos ou custos próprios.
+- A Tech Lemonade recebe dados quando uso os plugins? Não. Os plugins do Lemonade Labs não enviam à Tech Lemonade os dados que você usa ou gera com eles. Quando um plugin consulta fontes autorizadas, ele usa os recursos da sua plataforma de IA. É essa plataforma que processa as informações conforme suas políticas.
+- Preciso de acesso ao GitHub ou de uma chave de API? Não. Os arquivos são públicos e o plugin não tem conectores nem chave própria. Você só precisa de acesso à plataforma em que pretende usá-lo.
+- Por que o arquivo diz 0.3.0-alpha.1? É o número técnico da versão v0.3a. Trata-se de uma versão alfa: revise os prompts antes de usá-los.
+- Como recebo atualizações? Salve esta página nos favoritos e volte de tempos em tempos para conferir e baixar novas versões. A instalação por ZIP não recebe atualizações automáticas deste catálogo.
