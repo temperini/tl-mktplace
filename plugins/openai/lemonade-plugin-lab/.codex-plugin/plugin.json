@@ -1,0 +1,21 @@
+{
+  "name": "lemonade-plugin-lab",
+  "version": "0.1.0-alpha.1",
+  "description": "Mapeie rotinas recorrentes em uma única varredura e transforme uma rotina escolhida ou nova em uma solução reutilizável.",
+  "author": {
+    "name": "Tech Lemonade"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lemonade Plugin Lab",
+    "shortDescription": "Mapeie e recrie rotinas",
+    "longDescription": "Mapeie rotinas recorrentes em uma única varredura e transforme uma rotina escolhida ou nova em uma solução reutilizável.",
+    "developerName": "Tech Lemonade",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Use o Lemonade Plugin Lab e faça a varredura one-shot das minhas rotinas.",
+    "brandColor": "#00FF10"
+  }
+}

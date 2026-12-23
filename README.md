@@ -11,6 +11,17 @@ Site estático da Tech Lemonade. Recursos: Mestre Gerador de Prompts v0.3a e Lem
 3. Antes de divulgar, abra o endereço de produção em janela anônima e teste os três downloads. Use o arquivo downloads/SHA256SUMS.txt para conferir os hashes.
 4. Se quiser, conecte labs.techlemonade.org ao projeto depois de confirmar a configuração DNS. Não é obrigatório para lançar.
 
+## Catálogo de plugins
+
+Nome: `tech-lemonade-labs`. Claude: `.claude-plugin/marketplace.json` e `plugins/claude/`. Codex: `.agents/plugins/marketplace.json` e `plugins/openai/`. O `.vercelignore` mantém essas pastas fora do site.
+
+```bash
+claude plugin marketplace add temperini/lemonade-labs
+codex plugin marketplace add temperini/lemonade-labs
+```
+
+Ao lançar uma versão: suba `version` no `plugin.json` de cada edição, gere os ZIPs a partir das mesmas pastas, atualize `downloads/SHA256SUMS.txt` e rode `claude plugin validate --strict .`. Sem mudar `version`, quem já instalou não recebe a novidade. Tudo que entra aqui fica público, inclusive no histórico.
+
 ## Manter
 
 Use nomes de arquivo com versão, não sobrescreva versões publicadas e atualize o catálogo para apontar aos novos ZIPs. Ao adicionar outro recurso, inclua compatibilidade, passos de instalação, exemplo de uso e documentação. GitHub Releases é uma opção para arquivar distribuições futuras de forma rastreável; o catálogo mantém o link público para instalação. Publicação nos diretórios de OpenAI e Anthropic é um canal separado, sujeito à disponibilidade e revisão de cada plataforma.

@@ -1,0 +1,17 @@
+{
+  "name": "auditoria-prompt-injection",
+  "version": "1.0.0",
+  "description": "Auditoria estática de documentos em busca de prompt injection: instruções para modelos de IA escondidas em PDF, Office/ODF, HTML/SVG/EPUB, e-mail, imagem, Markdown, RTF, texto e zip.",
+  "author": {
+    "name": "Tech Lemonade"
+  },
+  "keywords": [
+    "prompt-injection",
+    "seguranca",
+    "auditoria",
+    "pdf",
+    "office",
+    "ocr"
+  ],
+  "homepage": "https://techlemonade.org/labs/"
+}

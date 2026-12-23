@@ -1,0 +1,8 @@
+{
+  "name": "lemonade-plugin-lab",
+  "version": "0.1.0-alpha.1",
+  "description": "Mapeie rotinas recorrentes em uma única varredura e transforme uma rotina escolhida ou nova em uma solução reutilizável.",
+  "author": {
+    "name": "Tech Lemonade"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "tech-lemonade-labs",
+  "interface": {
+    "displayName": "Lemonade Labs"
+  },
+  "plugins": [
+    {
+      "name": "mestre-gerador-de-prompts",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openai/mestre-gerador-de-prompts"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lemonade-plugin-lab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openai/lemonade-plugin-lab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mestre-gerador-de-prompts",
+  "version": "0.3.0-alpha.1",
+  "description": "Transforme uma ideia em um prompt, receba uma crítica objetiva e refine com perguntas de alto impacto.",
+  "author": {
+    "name": "Tech Lemonade"
+  }
+}

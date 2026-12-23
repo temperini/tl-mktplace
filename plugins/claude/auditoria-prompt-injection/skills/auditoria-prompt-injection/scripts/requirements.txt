@@ -1,0 +1,7 @@
+pymupdf>=1.24
+pillow>=10.1
+numpy>=1.26
+# opcional - liga OCR (texto em imagem e render x extracao automaticos):
+# rapidocr_onnxruntime>=1.3
+# instalar com "python -s -m pip install", sem --user: o "python -I" dos scripts
+# ignora a pasta de pacotes do usuario e nao enxerga o que foi instalado ali

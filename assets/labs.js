@@ -119,3 +119,18 @@ const labManual = document.getElementById("instalar-plugin-lab");
 function openLabManual() { if (labManual && location.hash === "#instalar-plugin-lab") labManual.open = true; }
 addEventListener("hashchange", openLabManual);
 openLabManual();
+
+for (const trigger of document.querySelectorAll("[data-copy]")) {
+  const source = document.getElementById(trigger.dataset.copy);
+  const feedback = trigger.nextElementSibling;
+  if (!source || !navigator.clipboard?.writeText) continue;
+  trigger.hidden = false;
+  trigger.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      feedback.textContent = "Copiado.";
+    } catch {
+      feedback.textContent = "Selecione o texto acima para copiar.";
+    }
+  });
+}

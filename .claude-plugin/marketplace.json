@@ -1,0 +1,24 @@
+{
+  "name": "tech-lemonade-labs",
+  "description": "Plugins gratuitos do Lemonade Labs, o laboratório aberto da Tech Lemonade.",
+  "owner": {
+    "name": "Tech Lemonade"
+  },
+  "plugins": [
+    {
+      "name": "mestre-gerador-de-prompts",
+      "source": "./plugins/claude/mestre-gerador-de-prompts",
+      "description": "Transforme uma ideia em um prompt, receba uma crítica objetiva e refine com perguntas de alto impacto."
+    },
+    {
+      "name": "lemonade-plugin-lab",
+      "source": "./plugins/claude/lemonade-plugin-lab",
+      "description": "Mapeie rotinas recorrentes em uma única varredura e transforme uma rotina escolhida ou nova em uma solução reutilizável."
+    },
+    {
+      "name": "auditoria-prompt-injection",
+      "source": "./plugins/claude/auditoria-prompt-injection",
+      "description": "Auditoria estática de documentos em busca de prompt injection: instruções para modelos de IA escondidas em PDF, Office/ODF, HTML/SVG/EPUB, e-mail, imagem, Markdown, RTF, texto e zip."
+    }
+  ]
+}
