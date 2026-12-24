@@ -1,2 +1,2 @@
 Logos das ferramentas listadas no Labs. As marcas pertencem aos seus donos e aparecem aqui so para identificar cada ferramenta.
-Origem dos arquivos: pacotes @lobehub/icons-static-svg 1.107.0 (MIT) e simple-icons 16.41.0 (CC0); Leonardo: foto do perfil oficial Leonardo-Interactive no GitHub.
+Origem dos arquivos: pacotes @lobehub/icons-static-svg 1.107.0 (MIT) e simple-icons 16.41.0 (CC0); Leonardo: foto do perfil oficial Leonardo-Interactive no GitHub; BasedLabs: icone do site oficial.
