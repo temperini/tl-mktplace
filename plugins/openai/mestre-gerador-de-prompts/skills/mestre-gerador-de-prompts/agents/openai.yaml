@@ -1,0 +1,8 @@
+interface:
+  display_name: Mestre Gerador de Prompts v0.3a
+  short_description: Forja rápida de prompts
+  default_prompt: Crie um prompt para planejar uma reunião fictícia de 30 minutos.
+    Quero agenda, crítica e perguntas para refinamento.
+  brand_color: '#FFDB30'
+policy:
+  allow_implicit_invocation: false

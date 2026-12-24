@@ -44,6 +44,16 @@ Antes de instalar, consulte os plugins instalados no **destino correto** pelos r
 - **A versão instalada é mais nova:** não faça downgrade automaticamente. Se a versão ou a identidade não puder ser confirmada, não remova nada nem prometa coexistência.
 - **Ao substituir:** prefira a atualização nativa. Se for possível instalar em paralelo, valide a nova antes de remover só a versão anterior que a pessoa autorizou. Se a plataforma exigir remover primeiro, avise antes de executar e explique se há caminho de recuperação. Preserve configurações, dados e outros plugins. No final, releia a lista de instalados e informe o que ficou ativo. Se não conseguir verificar ou remover, diga o que ficou pendente.
 
+## Catálogo público (rota preferida no Claude Code e no Codex)
+
+O catálogo `tech-lemonade-labs` fica no repositório público `temperini/tl-mktplace`. Use esta rota quando houver terminal local autorizado no computador certo. Ela permite buscar versões novas depois; o kit em ZIP continua como alternativa.
+
+- **Claude Code:** `claude plugin install lemonade-plugin-lab --marketplace temperini/tl-mktplace`. Confira com `claude plugin list`.
+- **Codex:** `codex plugin marketplace add temperini/tl-mktplace` e depois `codex plugin add lemonade-plugin-lab@tech-lemonade-labs --json`. Confira com `codex plugin list --marketplace tech-lemonade-labs --json`.
+- **Claude Cowork:** a própria pessoa abre Personalizar, Plugins, Adicionar marketplace, cola `temperini/tl-mktplace` e instala o Lemonade Plugin Lab.
+
+Se já existir um marketplace `tech-lemonade-labs` com outra origem, pare e peça orientação. Se já houver uma cópia instalada pelo kit, siga a seção "Se uma versão já estiver instalada" antes de instalar.
+
 ## Codex local
 
 Faça as etapas diretamente quando tiver acesso local autorizado; não peça ao usuário para executar comandos que você possa executar. Se estiver em nuvem ou sem acesso ao computador solicitado, explique a limitação e ofereça as instruções de importação abaixo.

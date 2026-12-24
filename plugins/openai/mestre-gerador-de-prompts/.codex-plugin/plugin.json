@@ -1,0 +1,27 @@
+{
+  "name": "mestre-gerador-de-prompts",
+  "version": "0.3.0-alpha.1",
+  "description": "Transforme uma ideia em um prompt, receba uma crítica objetiva e refine com perguntas de alto impacto.",
+  "author": {
+    "name": "Tech Lemonade"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mestre Gerador de Prompts v0.3a",
+    "shortDescription": "Forja rápida de prompts",
+    "longDescription": "Transforme uma ideia em um prompt, receba uma crítica objetiva e refine com perguntas de alto impacto.",
+    "developerName": "Tech Lemonade",
+    "category": "Productivity",
+    "capabilities": [
+      "skills"
+    ],
+    "defaultPrompt": [
+      "Transforme minha ideia em um prompt.",
+      "Faça uma crítica deste prompt.",
+      "Vamos refinar este prompt em uma rodada."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "brandColor": "#FFDB30"
+  }
+}
