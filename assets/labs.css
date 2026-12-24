@@ -302,3 +302,5 @@ html{scroll-padding-top:104px}
 .tape{font-size:11px;letter-spacing:.04em}}
 @media(prefers-reduced-motion:reduce){.squig{stroke-dashoffset:0}.bub{opacity:.8}
 .vessel,.lens,.com a>svg:first-child,.com a,.ticket a,.tile a{transform:none!important}}
+
+@media(max-width:380px){.ask{display:none}}
