@@ -16,8 +16,8 @@ Site estático da Tech Lemonade. Recursos: Mestre Gerador de Prompts v0.3a e Lem
 Nome: `tech-lemonade-labs`. Claude: `.claude-plugin/marketplace.json` e `plugins/claude/`. Codex: `.agents/plugins/marketplace.json` e `plugins/openai/`. O `.vercelignore` mantém essas pastas fora do site.
 
 ```bash
-claude plugin marketplace add temperini/lemonade-labs
-codex plugin marketplace add temperini/lemonade-labs
+claude plugin marketplace add temperini/tl-mktplace
+codex plugin marketplace add temperini/tl-mktplace
 ```
 
 Ao lançar uma versão: suba `version` no `plugin.json` de cada edição, gere os ZIPs a partir das mesmas pastas, atualize `downloads/SHA256SUMS.txt` e rode `claude plugin validate --strict .`. Sem mudar `version`, quem já instalou não recebe a novidade. Tudo que entra aqui fica público, inclusive no histórico.

@@ -5,7 +5,7 @@ Confere se um documento traz instruções escondidas para a IA antes de você us
 ## Instalação no Claude Code
 
 ```bash
-claude plugin install auditoria-prompt-injection --marketplace temperini/lemonade-labs
+claude plugin install auditoria-prompt-injection --marketplace temperini/tl-mktplace
 ```
 
 O plugin roda no seu computador e pede Python 3.10 ou mais novo, com três bibliotecas:

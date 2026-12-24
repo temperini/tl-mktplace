@@ -46,11 +46,11 @@ Antes de instalar, consulte os plugins instalados no **destino correto** pelos r
 
 ## Catálogo público (rota preferida no Claude Code e no Codex)
 
-O catálogo `tech-lemonade-labs` fica no repositório público `temperini/lemonade-labs`. Use esta rota quando houver terminal local autorizado no computador certo. Ela permite buscar versões novas depois; o kit em ZIP continua como alternativa.
+O catálogo `tech-lemonade-labs` fica no repositório público `temperini/tl-mktplace`. Use esta rota quando houver terminal local autorizado no computador certo. Ela permite buscar versões novas depois; o kit em ZIP continua como alternativa.
 
-- **Claude Code:** `claude plugin install lemonade-plugin-lab --marketplace temperini/lemonade-labs`. Confira com `claude plugin list`.
-- **Codex:** `codex plugin marketplace add temperini/lemonade-labs` e depois `codex plugin add lemonade-plugin-lab@tech-lemonade-labs --json`. Confira com `codex plugin list --marketplace tech-lemonade-labs --json`.
-- **Claude Cowork:** a própria pessoa abre Personalizar, Plugins, Adicionar marketplace, cola `temperini/lemonade-labs` e instala o Lemonade Plugin Lab.
+- **Claude Code:** `claude plugin install lemonade-plugin-lab --marketplace temperini/tl-mktplace`. Confira com `claude plugin list`.
+- **Codex:** `codex plugin marketplace add temperini/tl-mktplace` e depois `codex plugin add lemonade-plugin-lab@tech-lemonade-labs --json`. Confira com `codex plugin list --marketplace tech-lemonade-labs --json`.
+- **Claude Cowork:** a própria pessoa abre Personalizar, Plugins, Adicionar marketplace, cola `temperini/tl-mktplace` e instala o Lemonade Plugin Lab.
 
 Se já existir um marketplace `tech-lemonade-labs` com outra origem, pare e peça orientação. Se já houver uma cópia instalada pelo kit, siga a seção "Se uma versão já estiver instalada" antes de instalar.
 

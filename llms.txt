@@ -11,7 +11,7 @@
 - [Lemonade Plugin Lab](https://techlemonade.org/labs/#lemonade-plugin-lab) (alfa, v0.1.0-alpha.1, ChatGPT e Claude): Descubra onde você mais repete trabalho com IA e transforme seus melhores usos em rotinas prontas pra repetir ou automatizar. Guia de instalação: https://techlemonade.org/labs/instalar-plugin-lab.md
 - [Mestre Gerador de Prompts](https://techlemonade.org/labs/#ferramenta) (v0.3a, ChatGPT e Claude): Transforme um pedido vago em instruções que a IA entenda. Guia de instalação: https://techlemonade.org/labs/instalar-mestre.md
 - [Auditoria de Prompt Injection](https://techlemonade.org/labs/#auditoria) (v1.0.0, Claude Code): Descubra se um documento esconde instruções para a IA antes de usá-lo com ela.
-- [Catálogo de plugins](https://techlemonade.org/labs/#catalogo-plugins): um endereço, temperini/lemonade-labs, para instalar no Claude Code, no Claude Cowork e no Codex.
+- [Catálogo de plugins](https://techlemonade.org/labs/#catalogo-plugins): um endereço, temperini/tl-mktplace, para instalar no Claude Code, no Claude Cowork e no Codex.
 
 ## Jogo
 
