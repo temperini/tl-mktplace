@@ -21,7 +21,7 @@
 
 - [Ferramentas de IA](https://techlemonade.org/labs/#ferramentas-de-ia): seleção de ferramentas de outras empresas.
 - [Créditos por indicação](https://techlemonade.org/labs/#creditos): convites do Manus, da Lovable e do Lovart.
-- [Comunidade](https://techlemonade.org/labs/#comunidade): grupos no WhatsApp - News, para novidades e debates sobre os temas da comunidade, e Club, para divulgar negócios e serviços, com moderação - e o Juice Pack, com links para mais de 5.000 ferramentas.
+- [Comunidade](https://techlemonade.org/labs/#comunidade): grupos no WhatsApp - News, para novidades e debates sobre os temas da comunidade, e Club, para divulgar negócios e serviços - e o Juice Pack, com links para mais de 5.000 ferramentas.
 
 ## Perguntas rápidas
 
