@@ -304,3 +304,10 @@ html{scroll-padding-top:104px}
 .vessel,.lens,.com a>svg:first-child,.com a,.ticket a,.tile a{transform:none!important}}
 
 @media(max-width:380px){.ask{display:none}}
+
+.logo-tile,.c-image .logo-tile,.c-av .logo-tile,.c-study .logo-tile{overflow:hidden;border-radius:13px;background:#fff}
+.logo-tile img{display:block}.logo-tile .full{width:100%;height:100%}
+.tile[data-cat] small{color:var(--c)}
+.tile[data-cat] a:hover small,.tile.picked[data-cat] small{color:#4d4458}
+.stub{position:relative}
+.stub img{position:absolute;right:24px;top:26px;box-sizing:content-box;padding:12px;border-radius:18px;background:#fff}
